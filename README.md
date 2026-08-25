@@ -6,6 +6,13 @@ Projeto de análise exploratória dos dados das ações da Magazine Luiza ao lon
 
 Analisar o comportamento do preço das ações ao longo do período, identificando tendências, distribuição dos preços, variações mensais e oscilações diárias.
 
+## Dados
+
+A base utilizada neste projeto foi disponibilizada como material de apoio durante o curso e, por esse motivo, o arquivo original não está incluído neste repositório.
+
+Os dados representam cotações históricas das ações da Magazine Luiza ao longo de 2021.
+
+
 ## Tecnologias utilizadas
 
 - Python
