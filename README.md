@@ -43,4 +43,4 @@ Os dados representam cotações históricas das ações da Magazine Luiza ao lon
 
 O notebook completo com código, gráficos e interpretações está disponível neste repositório:
 
-`analise_acoes_magazine_luiza.ipynb`
+[📓 Abrir notebook completo](analise_acoes_magazine_luiza.ipynb)
